@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <RootNamespace>SellHelper.Api</RootNamespace>
+    <AssemblyName>SellHelper.Api</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SellHelper.Application\SellHelper.Application.csproj" />
+    <ProjectReference Include="..\SellHelper.Infrastructure\SellHelper.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>
