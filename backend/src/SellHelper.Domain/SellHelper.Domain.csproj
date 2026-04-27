@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SellHelper.Domain</RootNamespace>
+    <AssemblyName>SellHelper.Domain</AssemblyName>
+  </PropertyGroup>
+</Project>

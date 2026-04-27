@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SellHelper</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full name</string>
+    <string name="business_name">Business name (optional)</string>
+    <string name="phone_number">Phone (optional)</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="products">Products</string>
+    <string name="orders">Orders</string>
+    <string name="comments">Comments</string>
+    <string name="analytics">Analytics</string>
+    <string name="subscription">Subscription</string>
+    <string name="logout">Logout</string>
+    <string name="add_product">Add product</string>
+    <string name="save">Save</string>
+    <string name="empty">Nothing here yet.</string>
+    <string name="upgrade_basic">Upgrade · Basic</string>
+    <string name="upgrade_pro">Upgrade · Pro</string>
+    <string name="cancel_sub">Cancel subscription</string>
+</resources>
